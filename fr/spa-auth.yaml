@@ -1,0 +1,69 @@
+# The single-page apps' account pages (anetos make:auth) in French.
+# Copied into an app that has them by `anetos locale:add fr`; the keys
+# shared with auth.yaml have its text.
+auth:
+  fields:
+    name: "Nom"
+    email: "E-mail"
+    password: "Mot de passe"
+    password_confirmation: "Confirmer le mot de passe"
+    new_password: "Nouveau mot de passe"
+    current_password: "Mot de passe actuel"
+    code: "Code"
+  register:
+    title: "Inscription"
+    submit: "S'inscrire"
+    have_account: "Déjà inscrit ?"
+  login:
+    title: "Connexion"
+    submit: "Se connecter"
+    no_account: "Pas encore de compte ?"
+  forgot:
+    title: "Mot de passe oublié ?"
+    intro: "Saisissez votre adresse e-mail : nous vous enverrons un lien pour choisir un nouveau mot de passe."
+    submit: "M'envoyer un lien de réinitialisation"
+  reset:
+    title: "Choisir un nouveau mot de passe"
+    submit: "Réinitialiser le mot de passe"
+  challenge:
+    title: "Double authentification"
+    intro: "Saisissez le code affiché par votre application d'authentification, ou l'un de vos codes de récupération."
+    submit: "Se connecter"
+  dashboard:
+    hello: "Bonjour, {name}"
+    verify: "Veuillez vérifier votre adresse e-mail : nous vous avons envoyé un lien."
+    resend: "Renvoyer le lien"
+    logout: "Se déconnecter"
+  settings:
+    profile: "Profil"
+    password_change: "Changer le mot de passe"
+  two_factor:
+    title: "Double authentification"
+    off: "La double authentification est désactivée : votre mot de passe suffit pour vous connecter. Activez-la pour demander aussi un code d'une application d'authentification."
+    enable: "Activer"
+    scan: "Scannez ce QR code avec votre application d'authentification, puis saisissez le code qu'elle affiche."
+    key: "Ou saisissez cette clé :"
+    confirm: "Activer"
+    on: {one: "La double authentification est activée. Il reste {count} code de récupération.", other: "La double authentification est activée. Il reste {count} codes de récupération."}
+    codes: "Vos codes de récupération (gardez-les en lieu sûr : chacun permet de se connecter une fois sans l'application ; ils ne seront plus affichés) :"
+    new_codes: "Nouveaux codes de récupération"
+    disable: "Désactiver"
+  status:
+    verified: "Votre adresse e-mail est vérifiée."
+    verification_sent: "Nous vous avons envoyé un nouveau lien de vérification."
+    reset_sent: "Si cette adresse correspond à un compte, nous lui avons envoyé un lien."
+    password_reset: "Votre mot de passe a été réinitialisé. Vous pouvez vous connecter."
+    two_factor_on: "La double authentification est activée."
+    two_factor_off: "La double authentification est désactivée."
+    logged_out: "Vous êtes déconnecté."
+  spa:
+    account: "Votre compte"
+    api_down: "L'API n'a pas répondu : {error}"
+    retry: "Réessayer"
+    token_answer: "L'API a répondu avec un jeton : ajoutez l'origine de cette page à HTTP_SPA_ORIGINS."
+    start_over: "Recommencer"
+    verify_title: "Vérifiez votre adresse e-mail"
+    verifying: "Vérification de votre adresse e-mail…"
+    link_invalid: "Ce lien n'est pas valide ou a expiré."
+    link_expired: "Les liens expirent : connectez-vous pour en recevoir un autre."
+    password_changed: "Mot de passe modifié. Vos autres navigateurs et appareils sont déconnectés."

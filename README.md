@@ -5,8 +5,9 @@
 # Anetos locales
 
 Translations of [Anetos](https://anetos.dev)'s own messages: validation
-messages, error pages, login messages, date and number formats, and the
-pages and emails `anetos make:auth` writes. One folder per locale:
+messages, error pages, login messages, date and number formats, the
+pages and emails `anetos make:auth` writes, and the text of the
+single-page apps `anetos new --frontend` writes. One folder per locale:
 
 | Locale | Language | Status |
 |---|---|---|
@@ -23,10 +24,12 @@ go tool anetos locale:add fr
 go run . locale:check
 ```
 
-`locale:add` copies `fr/framework.yaml`, and `fr/auth.yaml` if the app
-has `make:auth`'s pages, into the app's `locales/fr/`. From then on the
-files are the app's: change any message there. `locale:add fr` again
-(with `--force`) replaces them with this repository's latest.
+`locale:add` copies `fr/framework.yaml`, and each of `fr/auth.yaml`,
+`fr/spa.yaml` and `fr/spa-auth.yaml` whose English file the app has
+(`make:auth`'s pages, a single-page app's text and account pages), into
+the app's `locales/fr/`, with the keys of the app's English file. From
+then on the files are the app's: change any message there. `locale:add
+fr` again (with `--force`) replaces them with this repository's latest.
 
 Your app's own text (its pages and emails) is yours to translate: add the
 same keys as in `locales/en/` to `locales/fr/`.
@@ -42,6 +45,14 @@ Each folder has:
   pattern, the language's own name) and `relative.*`.
 - `auth.yaml`: the keys of `make:auth`'s English text
   ([`locale.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/auth/locale.yaml.tmpl)).
+- `spa.yaml`: the keys of the single-page apps' English text
+  ([`spa.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/spa-common/locales/spa.yaml.tmpl)):
+  the layout, the home and error pages.
+- `spa-auth.yaml`: the keys of their account pages
+  ([`spa-auth.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/auth/spa-common/locales/spa-auth.yaml.tmpl)).
+  Many are `auth.yaml`'s too, and must read the same: a web app gets
+  them from `auth.yaml`; an API app with a single-page app, from
+  `spa-auth.yaml`, beside the API's part of `auth.yaml`.
 
 Placeholders (`{label}`, `{0}`, `{count}`) stay as they are; plural
 messages need the [CLDR plural categories](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html)
@@ -53,7 +64,7 @@ the language uses; date patterns and names follow the language's
 1. Copy a folder to the new locale's name (a BCP 47 tag: `de`, `pt-BR`)
    and translate every message.
 2. Run the check, which compares every folder with the English messages
-   of the framework and of `make:auth`:
+   of the framework, of `make:auth` and of the single-page apps:
 
    ```sh
    go test ./...

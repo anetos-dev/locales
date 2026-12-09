@@ -1,0 +1,19 @@
+# The single-page apps' text (anetos new --frontend) in Spanish. Copied
+# into an app that has them by `anetos locale:add es`.
+nav:
+  label: "Principal"
+  home: "Inicio"
+  languages: "Idiomas"
+  menu: "Menú"
+errors:
+  not_found: "Página no encontrada"
+  not_found_detail: "No hay ninguna página en esta dirección."
+  home: "Ir a la página de inicio"
+home:
+  title: "Inicio"
+  welcome: "Te damos la bienvenida a {app}"
+  edit: "Edita esta página en {file}; Vite la actualiza al guardar."
+  next: "Próximos pasos"
+  crud: "añade un modelo, su migración, su API y páginas para listar, ver, crear, editar y eliminar publicaciones, y una prueba."
+  auth: "añade cuentas: registro, inicio de sesión, restablecimiento de contraseña y autenticación en dos pasos."
+  migrate: "aplica las migraciones; go run . help muestra todos los comandos."

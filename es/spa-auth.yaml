@@ -1,0 +1,69 @@
+# The single-page apps' account pages (anetos make:auth) in Spanish.
+# Copied into an app that has them by `anetos locale:add es`; the keys
+# shared with auth.yaml have its text.
+auth:
+  fields:
+    name: "Nombre"
+    email: "Correo electrónico"
+    password: "Contraseña"
+    password_confirmation: "Confirmar contraseña"
+    new_password: "Nueva contraseña"
+    current_password: "Contraseña actual"
+    code: "Código"
+  register:
+    title: "Registro"
+    submit: "Registrarse"
+    have_account: "¿Ya estás registrado?"
+  login:
+    title: "Iniciar sesión"
+    submit: "Iniciar sesión"
+    no_account: "¿Aún no tienes cuenta?"
+  forgot:
+    title: "¿Olvidaste tu contraseña?"
+    intro: "Escribe tu correo electrónico: te enviaremos un enlace para elegir una nueva contraseña."
+    submit: "Enviarme un enlace"
+  reset:
+    title: "Elige una nueva contraseña"
+    submit: "Restablecer contraseña"
+  challenge:
+    title: "Autenticación en dos pasos"
+    intro: "Introduce el código que muestra tu aplicación de autenticación, o uno de tus códigos de recuperación."
+    submit: "Iniciar sesión"
+  dashboard:
+    hello: "Hola, {name}"
+    verify: "Verifica tu correo electrónico: te hemos enviado un enlace."
+    resend: "Enviar el enlace de nuevo"
+    logout: "Cerrar sesión"
+  settings:
+    profile: "Perfil"
+    password_change: "Cambiar contraseña"
+  two_factor:
+    title: "Autenticación en dos pasos"
+    off: "La autenticación en dos pasos está desactivada: basta con tu contraseña para entrar. Actívala para pedir también un código de una aplicación de autenticación."
+    enable: "Activar"
+    scan: "Escanea este código QR con tu aplicación de autenticación y escribe el código que muestra."
+    key: "O escribe esta clave:"
+    confirm: "Activar"
+    on: {one: "La autenticación en dos pasos está activada. Queda {count} código de recuperación.", other: "La autenticación en dos pasos está activada. Quedan {count} códigos de recuperación."}
+    codes: "Tus códigos de recuperación (guárdalos en un lugar seguro: cada uno sirve para entrar una vez sin la aplicación; no se volverán a mostrar):"
+    new_codes: "Nuevos códigos de recuperación"
+    disable: "Desactivar"
+  status:
+    verified: "Tu correo electrónico está verificado."
+    verification_sent: "Te hemos enviado un nuevo enlace de verificación."
+    reset_sent: "Si esa dirección tiene una cuenta, le hemos enviado un enlace."
+    password_reset: "Tu contraseña se ha restablecido. Ya puedes iniciar sesión."
+    two_factor_on: "La autenticación en dos pasos está activada."
+    two_factor_off: "La autenticación en dos pasos está desactivada."
+    logged_out: "Has cerrado la sesión."
+  spa:
+    account: "Tu cuenta"
+    api_down: "La API no respondió: {error}"
+    retry: "Reintentar"
+    token_answer: "La API respondió con un token: añade el origen de esta página a HTTP_SPA_ORIGINS."
+    start_over: "Empezar de nuevo"
+    verify_title: "Verifica tu correo electrónico"
+    verifying: "Verificando tu correo electrónico…"
+    link_invalid: "Este enlace no es válido o ha caducado."
+    link_expired: "Los enlaces caducan: inicia sesión para que te enviemos otro."
+    password_changed: "Contraseña cambiada. Se ha cerrado la sesión en tus otros navegadores y dispositivos."

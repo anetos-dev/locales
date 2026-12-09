@@ -1,0 +1,19 @@
+# The single-page apps' text (anetos new --frontend) in Bangla. Copied
+# into an app that has them by `anetos locale:add bn`.
+nav:
+  label: "প্রধান"
+  home: "হোম"
+  languages: "ভাষা"
+  menu: "মেনু"
+errors:
+  not_found: "পাতাটি পাওয়া যায়নি"
+  not_found_detail: "এই ঠিকানায় কোনো পাতা নেই।"
+  home: "হোম পাতায় যান"
+home:
+  title: "হোম"
+  welcome: "{app}-এ স্বাগতম"
+  edit: "এই পাতাটি {file}-এ সম্পাদনা করুন; সংরক্ষণ করলেই Vite এটি হালনাগাদ করে।"
+  next: "পরের ধাপ"
+  crud: "একটি মডেল, তার মাইগ্রেশন, তার API, এবং পোস্টগুলো দেখানো, তালিকা করা, তৈরি, সম্পাদনা ও মুছে ফেলার পাতা, সঙ্গে একটি টেস্ট যোগ করে।"
+  auth: "অ্যাকাউন্ট যোগ করে: নিবন্ধন, লগ ইন, পাসওয়ার্ড রিসেট, দুই-ধাপের যাচাইকরণ।"
+  migrate: "মাইগ্রেশনগুলো চালায়; go run . help সব কমান্ডের তালিকা দেখায়।"
