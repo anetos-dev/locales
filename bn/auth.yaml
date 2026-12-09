@@ -1,6 +1,14 @@
 # The account pages and emails of `anetos make:auth` in Bangla. Copied
 # into an app that has them by `anetos locale:add bn`.
 auth:
+  labels:
+    name: "নাম"
+    email: "ইমেইল"
+    password: "পাসওয়ার্ড"
+    current_password: "বর্তমান পাসওয়ার্ড"
+    code: "কোড"
+    locale: "ভাষা"
+    time_zone: "সময় অঞ্চল"
   fields:
     name: "নাম"
     email: "ইমেইল"

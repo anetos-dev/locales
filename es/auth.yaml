@@ -1,6 +1,14 @@
 # The account pages and emails of `anetos make:auth` in Spanish. Copied
 # into an app that has them by `anetos locale:add es`.
 auth:
+  labels:
+    name: "nombre"
+    email: "correo electrónico"
+    password: "contraseña"
+    current_password: "contraseña actual"
+    code: "código"
+    locale: "idioma"
+    time_zone: "zona horaria"
   fields:
     name: "Nombre"
     email: "Correo electrónico"

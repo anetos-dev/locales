@@ -44,7 +44,9 @@ Each folder has:
   `format.*` (month and day names, CLDR date patterns, the currency
   pattern, the language's own name) and `relative.*`.
 - `auth.yaml`: the keys of `make:auth`'s English text
-  ([`locale.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/auth/locale.yaml.tmpl)).
+  ([`locale.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/auth/locale.yaml.tmpl)),
+  with `auth.labels.*`, the fields' names in validation messages ("The
+  email field is required."), lowercase as they read mid-sentence.
 - `spa.yaml`: the keys of the single-page apps' English text
   ([`spa.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/spa-common/locales/spa.yaml.tmpl)):
   the layout, the home and error pages.

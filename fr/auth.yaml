@@ -1,6 +1,14 @@
 # The account pages and emails of `anetos make:auth` in French. Copied
 # into an app that has them by `anetos locale:add fr`.
 auth:
+  labels:
+    name: "nom"
+    email: "e-mail"
+    password: "mot de passe"
+    current_password: "mot de passe actuel"
+    code: "code"
+    locale: "langue"
+    time_zone: "fuseau horaire"
   fields:
     name: "Nom"
     email: "E-mail"
