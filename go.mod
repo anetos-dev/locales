@@ -2,10 +2,10 @@ module anetos.dev/locales
 
 go 1.26.0
 
-require anetos.dev/anetos v0.6.0
+require anetos.dev/anetos v0.7.0
 
 require (
-	anetos.dev/anetos/cli v0.6.0 // indirect
+	anetos.dev/anetos/cli v0.7.0 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/modelcontextprotocol/go-sdk v1.8.0 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
