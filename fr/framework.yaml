@@ -110,6 +110,15 @@ auth:
 ai:
   usage_limit: "Vous avez atteint votre limite d'utilisation de l'IA. Réessayez dans {wait}."
 
+orgs:
+  invitation:
+    subject: "Vous êtes invité à rejoindre {org}"
+    invited_by: "{inviter} vous invite à rejoindre {org}."
+    invited: "Vous êtes invité à rejoindre {org}."
+    action: "Accepter l'invitation"
+    expires: "L'invitation expire le {date}."
+    ignore: "Si vous ne l'attendiez pas, vous pouvez ignorer cet e-mail."
+
 format:
   language: "français"
   months: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
