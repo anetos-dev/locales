@@ -118,6 +118,49 @@ orgs:
     action: "Aceptar la invitación"
     expires: "La invitación vence el {date}."
     ignore: "Si no la esperabas, puedes ignorar este correo."
+  notice:
+    someone: "Alguien"
+    open: "Abrir la aplicación"
+    transfer_started:
+      subject: "{by} empezó a transferir {org}"
+      body: "{by} empezó a transferir {org} a {to}. Se te avisará en cada paso; cualquier propietario puede cancelarla hasta que se realice."
+    transfer_offer:
+      subject: "{by} quiere transferirte {org}"
+      body: "{by} quiere hacerte propietario de {org}. Acepta la transferencia en la aplicación antes del {date}, o déjala vencer."
+    transfer_approved:
+      subject: "{by} aprobó la transferencia de {org}"
+      body: "{by} aprobó la transferencia de {org} a {to}. Ahora espera a que {to} la acepte."
+    transfer_accepted:
+      subject: "{to} aceptó la transferencia de {org}"
+      body: "{to} aceptó la transferencia de {org}. Se realiza cuando el propietario que la inició la confirme."
+    transfer_confirmed:
+      subject: "{org} se transferirá el {date}"
+      body: "La transferencia de {org} a {to} está confirmada. El {date}, {to} será su único propietario y terminará el acceso de los demás miembros. Se puede cancelar hasta entonces."
+    transfer_canceled:
+      subject: "Se canceló la transferencia de {org}"
+      body: "La transferencia de {org} a {to} no se realizará."
+    transfer_completed:
+      subject: "{org} fue transferida"
+      body: "{org} ahora pertenece a {to}. El acceso de sus antiguos miembros ha terminado."
+    deletion_started:
+      subject: "{by} quiere eliminar {org}"
+      body: "{by} empezó a eliminar {org}. Otro propietario debe aprobarlo en la aplicación antes del {date}, o vencerá."
+    deletion_canceled:
+      subject: "Se canceló la eliminación de {org}"
+      body: "{org} no se eliminará."
+    org_deleted:
+      subject: "{org} fue eliminada"
+      body: "{by} eliminó {org}. Sus propietarios pueden restaurarla hasta el {date}; después sus datos se eliminan para siempre."
+      body_now: "{org} fue eliminada junto con la cuenta de su propietario. Sus datos se eliminan para siempre."
+    org_restored:
+      subject: "{org} fue restaurada"
+      body: "{by} restauró {org}."
+    owner_added:
+      subject: "{to} ahora es propietario de {org}"
+      body: "{by} hizo a {to} propietario de {org}. Si no lo esperabas, revisa los miembros de la organización en la aplicación."
+    owner_removed:
+      subject: "{to} ya no es propietario de {org}"
+      body: "{by} quitó a {to} el rol de propietario en {org}. Si no lo esperabas, revisa los miembros de la organización en la aplicación."
 
 format:
   language: "español"
