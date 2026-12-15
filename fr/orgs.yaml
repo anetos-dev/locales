@@ -15,10 +15,14 @@ orgs:
     members: "Membres"
     teams: "Équipes"
     settings: "Paramètres"
+  # The question before deleting or removing something: a record, a team,
+  # a member.
+  confirm: "Continuer ? Cette action est irréversible."
   overview:
     lead: "Ses membres, ses équipes et ses paramètres."
     personal: "Votre organisation personnelle."
-    pages: "Pages"
+    guest: "Vous avez un accès invité : vous voyez seulement ce sur quoi vous avez un rôle."
+    pages: "Cette organisation"
   fields:
     name: "Nom"
     slug: "Nom dans l'URL"
@@ -87,10 +91,10 @@ orgs:
     slug_stays: "Son nom dans l'URL, {slug}, ne change jamais."
     save: "Enregistrer"
     transfer: "Transférer l'organisation"
-    transfer_text: "Cédez l'organisation à un autre utilisateur. Un autre propriétaire l'approuve (s'il y en a un), le destinataire accepte, vous confirmez, et il a lieu un jour plus tard : il en est alors le seul propriétaire, et ses membres, ses équipes et ses invitations disparaissent. Ses données restent."
+    transfer_text: "Cédez l'organisation à un autre utilisateur. Un autre propriétaire l'approuve (s'il y en a un), le destinataire accepte, vous confirmez, et il a lieu après un délai d'attente : il en est alors le seul propriétaire, et ses membres, ses équipes et ses invitations disparaissent. Ses données restent."
     start_transfer: "Commencer le transfert"
     delete: "Supprimer l'organisation"
-    delete_text: "Supprimez l'organisation et toutes ses données. Un autre propriétaire l'approuve, s'il y en a un. Ses propriétaires peuvent la restaurer pendant 30 jours ; ensuite, elle est supprimée définitivement."
+    delete_text: "Supprimez l'organisation et toutes ses données. Un autre propriétaire l'approuve, s'il y en a un. Ses propriétaires peuvent la restaurer pendant un certain temps depuis leur page des organisations ; ensuite, elle est supprimée définitivement."
     delete_org: "Supprimer l'organisation"
     deletion: "Suppression en attente"
     type_slug: "Tapez {slug} pour confirmer"

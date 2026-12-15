@@ -15,10 +15,14 @@ orgs:
     members: "Miembros"
     teams: "Equipos"
     settings: "Ajustes"
+  # The question before deleting or removing something: a record, a team,
+  # a member.
+  confirm: "¿Seguro? No se puede deshacer."
   overview:
     lead: "Sus miembros, equipos y ajustes."
     personal: "Tu organización personal."
-    pages: "Páginas"
+    guest: "Tienes acceso de invitado: ves solo aquello en lo que tienes un rol."
+    pages: "Esta organización"
   fields:
     name: "Nombre"
     slug: "Nombre en la URL"
@@ -87,10 +91,10 @@ orgs:
     slug_stays: "Su nombre en la URL, {slug}, no cambia nunca."
     save: "Guardar"
     transfer: "Transferir la organización"
-    transfer_text: "Transfiere la organización a otro usuario. Otro propietario lo aprueba (si lo hay), el destinatario acepta, tú confirmas, y ocurre un día después: entonces será su único propietario, y sus miembros, equipos e invitaciones desaparecerán. Sus datos se mantienen."
+    transfer_text: "Transfiere la organización a otro usuario. Otro propietario lo aprueba (si lo hay), el destinatario acepta, tú confirmas, y ocurre tras un periodo de espera: entonces será su único propietario, y sus miembros, equipos e invitaciones desaparecerán. Sus datos se mantienen."
     start_transfer: "Empezar la transferencia"
     delete: "Eliminar la organización"
-    delete_text: "Elimina la organización y todos sus datos. Otro propietario lo aprueba, si lo hay. Sus propietarios pueden restaurarla durante 30 días; después desaparece para siempre."
+    delete_text: "Elimina la organización y todos sus datos. Otro propietario lo aprueba, si lo hay. Sus propietarios pueden restaurarla durante un tiempo desde su página de organizaciones; después desaparece para siempre."
     delete_org: "Eliminar la organización"
     deletion: "Eliminación pendiente"
     type_slug: "Escribe {slug} para confirmar"
