@@ -1,0 +1,28 @@
+# The org resources' pages of `anetos make:crud --org` (their people,
+# invitations and tokens) in Bangla. Copied into an app that has them
+# by `anetos locale:add bn`. Each kind's own text is the app's.
+org_resources:
+  people:
+    title: "লোকজন"
+    empty: "এখানে এখনও কারও কোনো ভূমিকা নেই।"
+    give: "ভূমিকা দিন"
+    remove: "সরান"
+  invite:
+    title: "ইমেইলে আমন্ত্রণ জানান"
+    send: "আমন্ত্রণ পাঠান"
+  token:
+    title: "API টোকেন"
+    text: "প্রতিষ্ঠানের API ব্যবহারকারী কোনো প্রোগ্রামের জন্য একটি টোকেন: এটি শুধু এটুকুই দেখে, এখানে আপনার ভূমিকা নিয়ে, তার বেশি কখনও নয়, এবং ৯০ দিন কাজ করে।"
+    shown_once: "আপনার নতুন টোকেন (এখনই কপি করুন, এটি আর দেখানো হবে না):"
+    create: "টোকেন তৈরি করুন"
+  status:
+    given: "ভূমিকা দেওয়া হয়েছে।"
+    removed: "ভূমিকা সরানো হয়েছে।"
+  fields:
+    who: "সদস্য বা দল"
+    role: "ভূমিকা"
+    token: "টোকেনের নাম"
+  labels:
+    who: "সদস্য বা দল"
+    role: "ভূমিকা"
+    token: "টোকেনের নাম"

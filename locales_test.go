@@ -25,17 +25,26 @@ const (
 	apiAuthTemplate = "internal/scaffold/templates/auth/api/locale.yaml.tmpl"
 	spaTemplate     = "internal/scaffold/templates/spa-common/locales/spa.yaml.tmpl"
 	spaAuthTemplate = "internal/scaffold/templates/auth/spa-common/locales/spa-auth.yaml.tmpl"
+	// make:orgs' text (the web stack's, which the Inertia stacks and the
+	// SPAs get too; an API project's alone is a subset), and make:crud
+	// --org's people cards.
+	orgsTemplate         = "internal/scaffold/templates/orgs/locale.yaml.tmpl"
+	apiOrgsTemplate      = "internal/scaffold/templates/orgs/api/locale.yaml.tmpl"
+	orgResourcesTemplate = "internal/scaffold/templates/crud/org/resources.yaml.tmpl"
 )
 
 // TestLocales checks every locale folder against the framework's English
 // messages, make:auth's and the single-page apps': every key translated,
 // the same placeholders, the plural forms the language needs, twelve
 // months and seven days. It checks the files as each kind of app gets
-// them from locale:add, which copies auth.yaml with the keys of the
-// app's own English file: a web app's framework.yaml and auth.yaml, and
-// an API app's with an SPA, framework.yaml, auth.yaml with the API's
-// keys, spa.yaml and spa-auth.yaml (whose keys shared with auth.yaml
-// must read the same: the web app has them from auth.yaml).
+// them from locale:add, which copies auth.yaml and orgs.yaml with the
+// keys of the app's own English file: a web app's framework.yaml,
+// auth.yaml, orgs.yaml and org_resources.yaml; an API app's with an SPA,
+// framework.yaml, auth.yaml with the API's keys, spa.yaml and
+// spa-auth.yaml (whose keys shared with auth.yaml must read the same:
+// the web app has them from auth.yaml), orgs.yaml and
+// org_resources.yaml; and an API app's, framework.yaml, auth.yaml and
+// orgs.yaml with the API's keys.
 func TestLocales(t *testing.T) {
 	out, err := exec.Command("go", "list", "-m", "-f", "{{.Dir}}", "anetos.dev/anetos/cli").Output()
 	if err != nil {
@@ -48,8 +57,10 @@ func TestLocales(t *testing.T) {
 		}
 		return data
 	}
-	web := map[string][]byte{"auth.yaml": read(authTemplate)}
-	spa := map[string][]byte{"auth.yaml": read(apiAuthTemplate), "spa.yaml": read(spaTemplate), "spa-auth.yaml": read(spaAuthTemplate)}
+	web := map[string][]byte{"auth.yaml": read(authTemplate), "orgs.yaml": read(orgsTemplate), "org_resources.yaml": read(orgResourcesTemplate)}
+	spa := map[string][]byte{"auth.yaml": read(apiAuthTemplate), "spa.yaml": read(spaTemplate), "spa-auth.yaml": read(spaAuthTemplate),
+		"orgs.yaml": read(orgsTemplate), "org_resources.yaml": read(orgResourcesTemplate)}
+	api := map[string][]byte{"auth.yaml": read(apiAuthTemplate), "orgs.yaml": read(apiOrgsTemplate)}
 	entries, err := os.ReadDir(".")
 	if err != nil {
 		t.Fatal(err)
@@ -65,7 +76,7 @@ func TestLocales(t *testing.T) {
 			for _, app := range []struct {
 				name    string
 				english map[string][]byte
-			}{{"a web app", web}, {"an API app with an SPA", spa}} {
+			}{{"a web app", web}, {"an API app with an SPA", spa}, {"an API app", api}} {
 				fsys := fstest.MapFS{}
 				names := []string{"framework.yaml"}
 				for name, english := range app.english {

@@ -6,8 +6,9 @@
 
 Translations of [Anetos](https://anetos.dev)'s own messages: validation
 messages, error pages, login messages, date and number formats, the
-pages and emails `anetos make:auth` writes, and the text of the
-single-page apps `anetos new --frontend` writes. One folder per locale:
+pages and emails `anetos make:auth` writes, the text of the
+single-page apps `anetos new --frontend` writes, and the org pages of
+`anetos make:orgs` and `make:crud --org`. One folder per locale:
 
 | Locale | Language | Status |
 |---|---|---|
@@ -25,8 +26,10 @@ go run . locale:check
 ```
 
 `locale:add` copies `fr/framework.yaml`, and each of `fr/auth.yaml`,
-`fr/spa.yaml` and `fr/spa-auth.yaml` whose English file the app has
-(`make:auth`'s pages, a single-page app's text and account pages), into
+`fr/spa.yaml`, `fr/spa-auth.yaml`, `fr/orgs.yaml` and
+`fr/org_resources.yaml` whose English file the app has (`make:auth`'s
+pages, a single-page app's text and account pages, `make:orgs`' pages
+and the org resources' people cards), into
 the app's `locales/fr/`, with the keys of the app's English file. From
 then on the files are the app's: change any message there. `locale:add
 fr` again (with `--force`) replaces them with this repository's latest.
@@ -55,6 +58,15 @@ Each folder has:
   Many are `auth.yaml`'s too, and must read the same: a web app gets
   them from `auth.yaml`; an API app with a single-page app, from
   `spa-auth.yaml`, beside the API's part of `auth.yaml`.
+- `orgs.yaml`: the keys of `make:orgs`' English text
+  ([`locale.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/orgs/locale.yaml.tmpl)):
+  the org pages, the roles' names and the errors; an API project's
+  English file has a part of them. The framework's own emails about
+  orgs (`orgs.invitation.*`, `orgs.notice.*`) are in `framework.yaml`.
+- `org_resources.yaml`: the keys of `make:crud --org`'s people,
+  invitation and token cards
+  ([`resources.yaml.tmpl`](https://github.com/anetos-dev/anetos/blob/main/cli/internal/scaffold/templates/crud/org/resources.yaml.tmpl)).
+  Each kind's own text (`projects.yaml`) is the app's.
 
 Placeholders (`{label}`, `{0}`, `{count}`) stay as they are; plural
 messages need the [CLDR plural categories](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html)

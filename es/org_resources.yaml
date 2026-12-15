@@ -1,0 +1,28 @@
+# The org resources' pages of `anetos make:crud --org` (their people,
+# invitations and tokens) in Spanish. Copied into an app that has them
+# by `anetos locale:add es`. Each kind's own text is the app's.
+org_resources:
+  people:
+    title: "Personas"
+    empty: "Aquí nadie tiene aún un rol."
+    give: "Dar el rol"
+    remove: "Quitar"
+  invite:
+    title: "Invitar por correo electrónico"
+    send: "Enviar la invitación"
+  token:
+    title: "Token de la API"
+    text: "Un token para un programa que usa la API de la organización: solo ve esto, con tus roles aquí y nunca más que ellos, y funciona durante 90 días."
+    shown_once: "Tu nuevo token (cópialo ahora, no se volverá a mostrar):"
+    create: "Crear el token"
+  status:
+    given: "Rol asignado."
+    removed: "Rol quitado."
+  fields:
+    who: "Miembro o equipo"
+    role: "Rol"
+    token: "Nombre del token"
+  labels:
+    who: "miembro o equipo"
+    role: "rol"
+    token: "nombre del token"

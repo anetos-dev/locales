@@ -82,7 +82,7 @@ http:
     504: "Tiempo de espera de la puerta de enlace agotado"
   invalid_data: "Los datos proporcionados no son válidos."
   invalid_values: "La solicitud tiene valores no válidos."
-  csrf: "La página ha caducado. Recárguela y vuelva a intentarlo."
+  csrf: "La página ha caducado. Recárgala y vuelve a intentarlo."
   cross_origin: "Solicitud de otro origen rechazada."
   unsupported_locale: "Ese idioma no está disponible."
   problems: "Problemas"

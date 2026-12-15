@@ -1,0 +1,28 @@
+# The org resources' pages of `anetos make:crud --org` (their people,
+# invitations and tokens) in French. Copied into an app that has them
+# by `anetos locale:add fr`. Each kind's own text is the app's.
+org_resources:
+  people:
+    title: "Personnes"
+    empty: "Personne n'a encore de rôle ici."
+    give: "Donner le rôle"
+    remove: "Retirer"
+  invite:
+    title: "Inviter par e-mail"
+    send: "Envoyer l'invitation"
+  token:
+    title: "Jeton d'API"
+    text: "Un jeton pour un programme qui utilise l'API de l'organisation : il ne voit que ceci, avec vos rôles ici et jamais davantage, et fonctionne pendant 90 jours."
+    shown_once: "Votre nouveau jeton (copiez-le maintenant, il ne sera plus affiché) :"
+    create: "Créer le jeton"
+  status:
+    given: "Rôle attribué."
+    removed: "Rôle retiré."
+  fields:
+    who: "Membre ou équipe"
+    role: "Rôle"
+    token: "Nom du jeton"
+  labels:
+    who: "membre ou équipe"
+    role: "rôle"
+    token: "nom du jeton"
