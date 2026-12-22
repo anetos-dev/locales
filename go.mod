@@ -3,12 +3,12 @@ module anetos.dev/locales
 go 1.26.0
 
 require (
-	anetos.dev/anetos v0.9.0
+	anetos.dev/anetos v0.9.1
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
-	anetos.dev/anetos/cli v0.9.0 // indirect
+	anetos.dev/anetos/cli v0.9.1 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/modelcontextprotocol/go-sdk v1.9.1 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
@@ -19,7 +19,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/telemetry v0.0.0-20261209163622-71384a4e5764 // indirect
-	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
